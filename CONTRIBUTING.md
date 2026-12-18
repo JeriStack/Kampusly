@@ -40,8 +40,8 @@ Kampusly uses short-lived branches merged via Pull Requests. Direct pushes to `m
 | Branch Pattern | Purpose | Target |
 | :---: | :---: | :---: |
 | `main` | Stable, reviewed, release-ready code (protected). | — |
-| `develop` / `development` | Integration branch for staging ongoing work before release. | `main` |
-| `feature/<scope>-<slug>` | New feature work (e.g., `feature/schedules-conflict-engine`). | `development` / `main` |
+| `develop` | Integration / base branch for staging ongoing work before release. | `main` |
+| `feature/<scope>-<slug>` | New feature work (e.g., `feature/schedules-conflict-engine`). | `develop` |
 | `fix/<scope>-<slug>` | Bug fixes (e.g., `fix/navbar-mobile-backdrop`). | `main` |
 | `hotfix/<scope>-<slug>` | Urgent production fixes (e.g., `hotfix/api-cors-origin`). | `main` |
 | `docs/<slug>` | Documentation or OpenAPI contract updates. | `main` |
